@@ -1,4 +1,4 @@
-ARG BASE=node:26.13-alpine
+ARG BASE=node:26.14-alpine
 FROM $BASE AS builder
 # RUN apk add --no-cache tree
 # RUN apk add --no-cache libc6-compat
