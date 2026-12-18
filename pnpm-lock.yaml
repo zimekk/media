@@ -206,8 +206,8 @@ importers:
         specifier: ^10.4.14
         version: 10.7.1(postcss@8.5.34)
       babel-plugin-react-native-web:
-        specifier: ^0.21.0
-        version: 0.21.4
+        specifier: ^0.22.0
+        version: 0.22.0
       babel-plugin-styled-components:
         specifier: ^2.1.3
         version: 2.4.0(@babel/core@8.1.8)(styled-components@6.7.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(supports-color@8.1.1)
@@ -3124,8 +3124,8 @@ packages:
   babel-plugin-react-native-web@0.19.13:
     resolution: {integrity: sha512-4hHoto6xaN23LCyZgL9LJZc3olmAxd7b6jDzlZnKXAh4rRAbZRKNBJoOOdp46OBqgy+K0t0guTj5/mhA8inymQ==}
 
-  babel-plugin-react-native-web@0.21.4:
-    resolution: {integrity: sha512-FSclsDTGi5EcvpbW3TM7s8GLWwQqo5wI9zQqJr2m0IoJRenSkp1+bVvdeZXTNznI5Ms9Bry7DLBR+C5Shb9gtw==}
+  babel-plugin-react-native-web@0.22.0:
+    resolution: {integrity: sha512-TWHGurS1s+ZfFa2+EQTZQPLkS25gotowj6kqdJSnCVvKnQa/2KlCvAEuR/4aRhDT3i5DDWcRRh2q/fWctPgY5Q==}
 
   babel-plugin-styled-components@2.4.0:
     resolution: {integrity: sha512-voX7iwsNe4HyIwACtfeDSeUlbTo8ftFVdAa+oAFo19deENH8dTfeVD/W3b5V0gHkUsuAp4l9fz5hGeNLJZAGCw==}
@@ -11536,7 +11536,7 @@ snapshots:
 
   babel-plugin-react-native-web@0.19.13: {}
 
-  babel-plugin-react-native-web@0.21.4: {}
+  babel-plugin-react-native-web@0.22.0: {}
 
   babel-plugin-styled-components@2.4.0(@babel/core@8.1.8)(styled-components@6.7.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(supports-color@8.1.1):
     dependencies:
